@@ -1,0 +1,26 @@
+.cv-container {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f7f9fc;
+  color: #333;
+  padding: 20px;
+  border-radius: 12px;
+  width: 80%;
+  margin: 40px auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #1976d2;
+  text-align: center;
+}
+
+h2 {
+  border-bottom: 2px solid #1976d2;
+  padding-bottom: 4px;
+  margin-top: 20px;
+}
+
+ul {
+  list-style-type: square;
+  margin-left: 20px;
+}
